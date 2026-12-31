@@ -1,0 +1,11 @@
+{
+  "origin": "An AI-assisted original model, built with ChatGPT under my direction for a personal browser game. I then converted its painted texture into solid-color facets with Claude for this library.",
+  "reuse": "No third-party meshes, scans, textures or photographs are included. Photographs were only used to compare the look. An OpenStreetMap outline served as a guide for overall proportions while modeling. The shapes were redrawn, and no map data is included.",
+  "subject": "The Flavian amphitheatre of AD 70 to 80 in its present ruined outline. No modern signs, lifts or exhibition fittings. The design is ancient, but Italy regulates for-profit reproduction of state heritage separately from copyright. The site regulation is linked for review.",
+  "sources": [
+    "https://whc.unesco.org/en/list/91/",
+    "https://en.wikipedia.org/wiki/Colosseum",
+    "https://colosseo.it/sito/wp-content/uploads/2022/11/Regolamento-e-Tariffario-Riproduzioni-Beni-Culturali-Parco-archeologico-del-Colosseo.pdf"
+  ],
+  "requested": "download"
+}

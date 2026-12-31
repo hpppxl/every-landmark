@@ -1,0 +1,56 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Colosseum",
+  "height": 49.0,
+  "signature": "An elliptical arena with stacked arcades, where the tall outer ring breaks off in a sloping buttress.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Colosseum",
+    "https://whc.unesco.org/en/list/91/"
+  ],
+  "estimates": [
+    "Plan of about 189 by 156 m follows published figures. The height of 49 m is rounded up from the published 48 m.",
+    "Seating, inner walls and the exposed arena substructure are simplified. The paving is a plain ellipse.",
+    "The distant model shows the arcades as colored bands instead of openings.",
+    "Windows, joints and ornament are flat facets with simplified shapes and colors.",
+    "The front faces +Z. The study has no verified geographic placement."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 24097,
+      "bytes": 1532632,
+      "sha256": "17c3bff8f98a978666831c5fcb0a76040e489e35a8f31367f88f58fa148fcfe5",
+      "min": [
+        -94.83448791503906,
+        0.0,
+        -78.79010009765625
+      ],
+      "max": [
+        95.53809356689453,
+        49.0,
+        77.5999984741211
+      ]
+    },
+    "far": {
+      "triangles": 5532,
+      "bytes": 311204,
+      "sha256": "322204a401462b501869c301a1cd78d58b339f1599e77cb926d86a32c97b7cac",
+      "min": [
+        -95.00801849365234,
+        0.0,
+        -78.27340698242188
+      ],
+      "max": [
+        95.53740692138672,
+        49.0,
+        77.5999984741211
+      ]
+    }
+  }
+}
