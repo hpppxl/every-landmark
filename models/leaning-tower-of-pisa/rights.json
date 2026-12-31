@@ -1,0 +1,10 @@
+{
+  "origin": "An AI-assisted original model, built with ChatGPT under my direction for a personal browser game. I then converted its painted texture into solid-color facets with Claude for this library.",
+  "reuse": "No third-party meshes, scans, textures or photographs are included. Photographs were only used to compare the look. An OpenStreetMap outline served as a guide for overall proportions while modeling. The shapes were redrawn, and no map data is included.",
+  "subject": "The campanile built from 1173 to 1372. No modern safety fittings. The design is medieval, but Italy regulates for-profit reproduction of protected heritage separately from copyright, so please check that point for your use.",
+  "sources": [
+    "https://whc.unesco.org/en/list/395/",
+    "https://en.wikipedia.org/wiki/Leaning_Tower_of_Pisa"
+  ],
+  "requested": "download"
+}

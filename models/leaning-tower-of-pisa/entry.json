@@ -1,0 +1,16 @@
+{
+  "schema": "everylandmark-package/0.1",
+  "id": "leaning-tower-of-pisa",
+  "revision": 1,
+  "kind": "study",
+  "city": "Pisa",
+  "country": "Italy",
+  "view": [
+    0.75,
+    0.16
+  ],
+  "authors": [
+    "hpppxl"
+  ],
+  "license": "MIT"
+}

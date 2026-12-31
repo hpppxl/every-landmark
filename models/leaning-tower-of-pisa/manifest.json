@@ -1,0 +1,56 @@
+{
+  "schema": "everylandmark/1",
+  "name": "Leaning Tower of Pisa",
+  "height": 56.67,
+  "signature": "A white cylinder of six open galleries under a narrower belfry, leaning by about four degrees.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Leaning_Tower_of_Pisa",
+    "https://whc.unesco.org/en/list/395/"
+  ],
+  "estimates": [
+    "The high side reaches the published 56.67 m. The lean is set to 4 degrees, close to the published 3.97.",
+    "Bay counts, capitals and the belfry openings are simplified.",
+    "The distant model shows the galleries as recessed bands instead of open columns.",
+    "Windows, joints and ornament are flat facets with simplified shapes and colors.",
+    "The front faces +Z. The study has no verified geographic placement."
+  ],
+  "site": null,
+  "axes": [
+    "east",
+    "up",
+    "south"
+  ],
+  "units": "m",
+  "models": {
+    "near": {
+      "triangles": 24000,
+      "bytes": 1670860,
+      "sha256": "5622419303eeea72c5c32ac864d39fedc9c9e9c2ba107356f9c8e7d41b1d9d60",
+      "min": [
+        -9.247060775756836,
+        0.0,
+        -9.233702659606934
+      ],
+      "max": [
+        9.247060775756836,
+        56.66999816894531,
+        11.783804893493652
+      ]
+    },
+    "far": {
+      "triangles": 5500,
+      "bytes": 358604,
+      "sha256": "df13a5755babb5d5339a4c5bd068a7be85c6dd42207ccad47bf8d76f73b92855",
+      "min": [
+        -9.247060775756836,
+        0.0,
+        -9.214640617370605
+      ],
+      "max": [
+        9.247060775756836,
+        56.66999816894531,
+        11.78519344329834
+      ]
+    }
+  }
+}
